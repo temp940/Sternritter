@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>STERNRITTER | Signature Shades</title>
+  <link rel="stylesheet" href="style1.css">
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <a href="index.html" class="logo">STERNRITTER</a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="Suits_Collection.html">Our Collections</a></li>
+        <li><a href="Colours.html" aria-current="page">Signature Shades</a></li>
+        <li><a href="Size_Ur_Suit.html">Size Guide</a></li>
+        <li><a href="Basket.html">Basket</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <a href="contact.html#appointments" class="btn btn-small">BOOK APPOINTMENT</a>
+  </header>
+
+  <main>
+
+    <!-- INTRODUCTION -->
+    <section class="section center bg-glow">
+      <p class="small-welcome">BESPOKE / EXCLUSIVE / LIMITED EDITION</p>
+      <h1>Your Signature <span>Shade.</span></h1>
+      <div class="gold-line"></div>
+      <p>Explore five signature shades for your suit.</p>
+    </section>
+
+    <!-- SUIT CUSTOMISER (CSS only: each radio shows one suit image) -->
+    <section class="section flush-top grid cols-2 split">
+      <input class="visually-hidden" type="radio" name="suit-colour" id="black" checked>
+      <input class="visually-hidden" type="radio" name="suit-colour" id="ivory">
+      <input class="visually-hidden" type="radio" name="suit-colour" id="burgundy">
+      <input class="visually-hidden" type="radio" name="suit-colour" id="green">
+      <input class="visually-hidden" type="radio" name="suit-colour" id="navy">
+
+      <!-- SUIT IMAGE PREVIEW -->
+      <div class="frame suit-preview">
+        <img src="images/midnight_black.png" class="black" alt="Midnight Black Sternritter Suit">
+        <img src="images/Royal_Ivory.png" class="ivory" alt="Royal Ivory Sternritter Suit">
+        <img src="images/Imperial_Burgundy.png" class="burgundy" alt="Imperial Burgundy Sternritter Suit">
+        <img src="images/Emerald_Green.png" class="green" alt="Emerald Green Sternritter Suit">
+        <img src="images/Royal_Navy.png" class="navy" alt="Royal Navy Sternritter Suit">
+        <span class="tag">STERNRITTER / SIGNATURE COLLECTION</span>
+      </div>
+
+      <!-- COLOUR SELECTION PANEL -->
+      <div>
+        <p class="small-welcome">THE STERNRITTER PALETTE</p>
+        <h2 class="title-small">Define Your <span>Signature.</span></h2>
+        <p>Select a colour to preview your suit.</p>
+        <hr>
+        <p class="small-welcome">SELECT YOUR COLOUR</p>
+        <div class="colour-options">
+          <label for="black" class="colour-option black" title="Midnight Black"><span class="visually-hidden">Midnight Black</span></label>
+          <label for="ivory" class="colour-option ivory" title="Royal Ivory"><span class="visually-hidden">Royal Ivory</span></label>
+          <label for="burgundy" class="colour-option burgundy" title="Imperial Burgundy"><span class="visually-hidden">Imperial Burgundy</span></label>
+          <label for="green" class="colour-option green" title="Emerald Green"><span class="visually-hidden">Emerald Green</span></label>
+          <label for="navy" class="colour-option navy" title="Royal Navy"><span class="visually-hidden">Royal Navy</span></label>
+        </div>
+        <p class="colour-name black">MIDNIGHT BLACK</p>
+        <p class="colour-name ivory">ROYAL IVORY</p>
+        <p class="colour-name burgundy">IMPERIAL BURGUNDY</p>
+        <p class="colour-name green">EMERALD GREEN</p>
+        <p class="colour-name navy">ROYAL NAVY</p>
+        <div class="btn-row">
+          <a href="Size_Ur_Suit.html" class="btn btn-gold">CONTINUE TO SIZE GUIDE <span>&#8594;</span></a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <p>© 2026 STERNRITTER. All Rights Reserved.</p>
+    <p>London | Dubai | New York</p>
+  </footer>
+
+</body>
+</html>

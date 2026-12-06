@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>STERNRITTER | Your Basket</title>
+  <link rel="stylesheet" href="style1.css">
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <a href="index.html" class="logo">STERNRITTER</a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="Suits_Collection.html">Our Collections</a></li>
+        <li><a href="Colours.html">Signature Shades</a></li>
+        <li><a href="Size_Ur_Suit.html">Size Guide</a></li>
+        <li><a href="Basket.html" aria-current="page">Basket</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <a href="contact.html#appointments" class="btn btn-small">BOOK APPOINTMENT</a>
+  </header>
+
+  <main>
+    <section class="section narrow" id="selection" tabindex="-1">
+      <!-- CONFIRMATION -->
+      <section id="confirmation" class="confirmation panel center" tabindex="-1">
+        <h2>Demonstration <span>Complete.</span></h2>
+        <p>No order or payment has been made.</p>
+        <div class="btn-row">
+          <a href="#selection" class="btn">RETURN TO BASKET</a>
+          <a href="index.html" class="btn btn-gold">RETURN HOME</a>
+        </div>
+      </section>
+
+      <div class="workflow">
+        <h1>Your <span>Basket.</span></h1>
+        <p id="basket-instructions">School demonstration. Use fictional details only.</p>
+        <form class="panel grid cols-2" autocomplete="off" aria-describedby="basket-instructions">
+          <!-- YOUR SUIT -->
+          <h2 class="title-small full">Your Suit</h2>
+          <label class="field" for="suit">COLLECTION *
+            <select id="suit" required>
+              <option value="" disabled selected>Choose your collection</option>
+              <option>Atelier - From £450</option>
+              <option>Vesper - From £520</option>
+              <option>Dynasty - From £650</option>
+            </select>
+          </label>
+          <label class="field" for="shade">COLOUR *
+            <select id="shade" required>
+              <option value="" disabled selected>Choose your shade</option>
+              <option>Midnight Black</option>
+              <option>Royal Ivory</option>
+              <option>Imperial Burgundy</option>
+              <option>Emerald Green</option>
+              <option>Royal Navy</option>
+            </select>
+          </label>
+          <label class="field" for="fit">FIT *
+            <select id="fit" required>
+              <option value="" disabled selected>Choose your fit</option>
+              <option>Slim Fit</option>
+              <option>Tailored Fit</option>
+              <option>Relaxed Fit</option>
+            </select>
+          </label>
+          <label class="field" for="size">SIZE *
+            <select id="size" required>
+              <option value="" disabled selected>Choose your size</option>
+              <option>XS</option>
+              <option>S</option>
+              <option>M</option>
+              <option>L</option>
+              <option>XL</option>
+              <option>XXL</option>
+              <option>Bespoke Measurements</option>
+            </select>
+          </label>
+          <p class="note full"><a class="social-link" href="Size_Ur_Suit.html">Need help with sizing?</a></p>
+
+          <!-- DELIVERY DETAILS -->
+          <hr class="full">
+          <h2 class="title-small full">Delivery Details</h2>
+          <label class="field full" for="full-name">FULL NAME *
+            <input type="text" id="full-name" required>
+          </label>
+          <label class="field" for="email">EMAIL *
+            <input type="email" id="email" required>
+          </label>
+          <label class="field" for="phone">PHONE NUMBER *
+            <input type="tel" id="phone" required>
+          </label>
+          <label class="field full" for="address">FULL DELIVERY ADDRESS *
+            <textarea id="address" rows="2" placeholder="Street, city, postcode and country" required></textarea>
+          </label>
+          <p class="note full">Check highlighted fields. This practice checkout does not submit your details.</p>
+          <button type="button" popovertarget="payment" class="btn btn-gold full">COMPLETE DEMONSTRATION &#8594;</button>
+        </form>
+      </div>
+
+      <!-- MOCK PAYMENT CARD (HTML popover, no JavaScript) -->
+      <section id="payment" popover class="payment-card panel" aria-labelledby="payment-title">
+        <button type="button" popovertarget="payment" popovertargetaction="hide" class="btn btn-small">CLOSE</button>
+        <p class="small-welcome">STERNRITTER / DEMO CARD</p>
+        <h2 id="payment-title">Mock Payment</h2>
+        <p>Never enter real card details. Use a number beginning with 0000 and fictional digits.</p>
+        <form autocomplete="off" class="grid cols-2">
+          <label class="field full" for="demo-holder">FICTIONAL CARDHOLDER
+            <input id="demo-holder" type="text" placeholder="Demo Customer" required>
+          </label>
+          <label class="field full" for="demo-number">DEMO CARD NUMBER
+            <input id="demo-number" type="text" inputmode="numeric" maxlength="19" pattern="0000 ?[0-9]{4} ?[0-9]{4} ?[0-9]{4}" placeholder="0000 1234 5678 9012" title="Use 16 digits starting with 0000. Spaces are optional." required>
+          </label>
+          <label class="field" for="demo-expiry">DEMO EXPIRY
+            <input id="demo-expiry" type="text" maxlength="5" pattern="(0[1-9]|1[0-2])/[0-9]{2}" placeholder="12/30" required>
+          </label>
+          <label class="field" for="demo-code">DEMO SECURITY CODE
+            <input id="demo-code" type="text" inputmode="numeric" maxlength="3" pattern="[0-9]{3}" placeholder="123" required>
+          </label>
+          <button type="button" disabled class="btn full payment-disabled">FINISH DEMONSTRATION</button>
+          <a href="#confirmation" class="btn btn-gold full payment-finish">FINISH DEMONSTRATION</a>
+        </form>
+        <p class="note">Complete all four dummy fields to finish. Nothing is submitted or stored by this website.</p>
+      </section>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <p>© 2026 STERNRITTER. All Rights Reserved.</p>
+    <p>London | Dubai | New York</p>
+  </footer>
+
+</body>
+</html>
